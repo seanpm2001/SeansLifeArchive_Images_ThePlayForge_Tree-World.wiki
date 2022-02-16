@@ -5,14 +5,6 @@
 
 ![https://github.com/seanpm2001/ZooTree/blob/main/Graphics/TreeWorld/Wordmark/placeholder_title-hd.png](https://github.com/seanpm2001/ZooTree/blob/main/Graphics/TreeWorld/Wordmark/placeholder_title-hd.png)
 
-<details><summary><p lang="en">Click/tap here to expand/collapse the cover art</p></summary>
-
-![https://github.com/seanpm2001/ZooTree/blob/main/Graphics/TreeWorld/Title/title_screen-hd.png](https://github.com/seanpm2001/ZooTree/blob/main/Graphics/TreeWorld/Title/title_screen-hd.png)
-
-</details>
-
-![https://github.com/seanpm2001/ZooTree/blob/main/Graphics/TreeWorld/Icon/TreeWorldLogo.jpeg](https://github.com/seanpm2001/ZooTree/blob/main/Graphics/TreeWorld/Icon/TreeWorldLogo.jpeg)
-
 Welcome to the SeansLifeArchive_Images_ThePlayForge_Tree-World wiki!
 
 ## Starter pages
@@ -47,7 +39,7 @@ Welcome to the SeansLifeArchive_Images_ThePlayForge_Tree-World wiki!
 
 [Lemon](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Lemon)
 
-[List of tree expansion costs + branch expansion cost]
+[List of tree expansion costs + branch expansion cost](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/List-of-tree-expansion-costs-and-branch-expansion-costs)
 
 ### Critter capsules
 
@@ -98,6 +90,18 @@ Incomplete list. When it is completed, there should be 301 entries.
 [Ant (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Ant-(critter)) <!-- 010 !-->
 
 [Rhino (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Rhino-(critter)) <!-- 011 !-->
+[Rhino (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Rhino-(critter)) <!-- 011 !-->
+### Rarity levels
+
+[Common](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Rarity-Common)
+
+[Uncommon](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Rarity-Uncommon)
+
+[Rare](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Rarity-Rare)
+
+[Legendary](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Rarity-Legendary)
+
+[Limited](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Rarity-Limited)
 
 ### Plants
 
@@ -107,7 +111,7 @@ Incomplete list. When it is completed, there should be 301 entries.
 
 [Lapper berries (fruit)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Lapper-berries-(fruit))
 
-[Forest tails (moss)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Forest-tails-(moss))
+[Forest trails (moss)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Forest-trails-(moss))
 
 [Mushglooms (mushroom)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Mushglooms-(mushroom))
 

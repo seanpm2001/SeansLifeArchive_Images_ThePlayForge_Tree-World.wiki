@@ -15,6 +15,16 @@ Welcome to the SeansLifeArchive_Images_ThePlayForge_Tree-World wiki!
 
 [List of plants](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/List-of-plants)
 
+> [List of flowers](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/List-of-flowers)
+
+> [List of fruits](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/List-of-fruits)
+
+> [List of moss](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/List-of-moss)
+
+> [List of mushrooms](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/List-of-mushrooms)
+
+> [List of vines](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/List-of-vines)
+
 [List of goals](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/List-of-goals)
 
 [List of Poppy upgrades](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/List-of-Poppy-upgrades)
@@ -90,7 +100,109 @@ Incomplete list. When it is completed, there should be 301 entries.
 [Ant (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Ant-(critter)) <!-- 010 !-->
 
 [Rhino (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Rhino-(critter)) <!-- 011 !-->
-[Rhino (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Rhino-(critter)) <!-- 011 !-->
+
+[DogBird (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Dog-Bird-(critter)) <!-- 012 !-->
+
+[Sunfish (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Sunfish-(critter)) <!-- 013 !-->
+
+[Horse (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Horse-(critter)) <!-- 014 !-->
+
+[Polish Chicken (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Polish-Chicken-(critter)) <!-- 015 !-->
+
+[Strawnose (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Strawnose-(critter)) <!-- 016 !-->
+
+[Cheetah (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Cheetah-(critter)) <!-- 017 !-->
+
+[Cow (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Cow-(critter)) <!-- 018 !-->
+
+[Anglerfish (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Anglerfish-(critter)) <!-- 019 !-->
+
+[Wombat (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Wombat-(critter)) <!-- 020 !-->
+
+[Black sheep (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Black-sheep-(critter)) <!-- 021 !-->
+
+[Goat (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Goat-(critter)) <!-- 022 !-->
+
+[Dingo (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Dingo-(critter)) <!-- 023 !-->
+
+[Black Widow (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Black-Widow-(critter)) <!-- 024 !-->
+
+[Anteater (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Ant-eater-(critter)) <!-- 025 !-->
+
+[Kappa (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Kappa-(critter)) <!-- 026 !-->
+
+[Flying pig (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Flying-pig-(critter)) <!-- 027 !-->
+
+[Sprite (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Sprite-(critter)) <!-- 028 !-->
+
+[Bat (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Bat-(critter)) <!-- 029 !-->
+
+[Morp (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Morp-(critter)) <!-- 030 !-->
+
+[Electric Eel (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Electric-eel-(critter)) <!-- 031 !-->
+
+[Betta fish (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Betta-fish-(critter)) <!-- 032 !-->
+
+[Moss Crab (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Moss-crab-(critter)) <!-- 033 !-->
+
+[Dodo (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Dodo-(critter)) <!-- 034 !-->
+
+[Lovster (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Lovster-(critter)) <!-- 035 !-->
+
+[Rattlesnake (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Rattlesnake-(critter)) <!-- 036 !-->
+
+[Kiwi (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Kiwi-(critter)) <!-- 037 !-->
+
+[Toucan (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Toucan-(critter)) <!-- 038 !-->
+
+[Urchin (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Urchin-(critter)) <!-- 039 !-->
+
+[Chamelion (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Chamelion-(critter)) <!-- 040 !-->
+
+[Anklosaurus (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Anklosaurus-(critter)) <!-- 041 !-->
+
+[Koala (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Koala-(critter)) <!-- 042 !-->
+
+[Brown Bear (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Brown-bear-(critter)) <!-- 043 !-->
+
+[Mushling (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Mushling-(critter)) <!-- 044 !-->
+
+[TreeHorse (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/TreeHorse-(critter)) <!-- 045 !-->
+
+[Manta Ray (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Manta-Ray-(critter)) <!-- 046 !-->
+
+[Armadillo (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Armadillo-(critter)) <!-- 047 !-->
+
+[Turtle (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Turtle-(critter)) <!-- 048 !-->
+
+[Blue Diadem (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Blue-Diadem-(critter)) <!-- 049 !-->
+
+[Leafy Sea Dragon (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Leafy-Sea-Dragon-(critter)) <!-- 050 !-->
+
+[Naked mole rat (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Naked-Mole-Rat-(critter)) <!-- 051 !-->
+
+[Ramel (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Ramel-(critter)) <!-- 052 !-->
+
+[Camel (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Camel-(critter)) <!-- 053 !-->
+
+[Dragonfly (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Dragonfly-(critter)) <!-- 053 !-->
+
+[Fox (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Fox-(critter)) <!-- 054 !-->
+
+[Fennec Fox (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Fennec-Fox-(critter)) <!-- 055 !-->
+
+[Pika (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Pika-(critter)) <!-- 056 !-->
+
+[Sphinx (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Sphinx-(critter)) <!-- 057 !-->
+
+[Donkey (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Donkey-(critter)) <!-- 058 !-->
+
+[Meerkat (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Meerkat-(critter)) <!-- 059 !-->
+
+[Rabbit (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Rabbit-(critter)) <!-- 060 !-->
+
+[Tamarin (critter)](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Tamarin-(critter)) <!-- 061 !-->
+
 ### Rarity levels
 
 [Common](https://github.com/seanpm2001/SeansLifeArchive_Images_ThePlayForge_Tree-World/wiki/Rarity-Common)
@@ -197,6 +309,6 @@ Incomplete list. When it is completed, there should be 301 entries.
 
 ***
 
-**Page version:** `3 (2022, Tuesday, February 15th at 3:49 pm)`
+**Page version:** `5 (2022, Tuesday, February 15th at 8:32 pm)`
 
 ***
